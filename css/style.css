@@ -1,0 +1,1526 @@
+
+/* ========================================
+   TIMELESS NEPAL
+   Main Website Stylesheet
+   ======================================== */
+
+/* Importing Google Fonts for headings and body text */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Defining reusable colours and fonts for consistent styling */
+:root {
+    --primary-color: #193C35;
+    --secondary-color: #C6A66B;
+    --background-color: #F6F3EB;
+    --text-color: #252525;
+    --white: #FFFFFF;
+    --heading-font: 'Playfair Display', Georgia, serif;
+    --body-font: 'Poppins', Arial, sans-serif;
+}
+
+/* Resetting default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Applying global typography and background colour */
+body {
+    font-family: var(--body-font);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+/* Applying consistent typography to headings */
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    line-height: 1.3;
+}
+
+/* Removing default underlines from links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Preventing images from overflowing their containers */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ========================================
+   ACCESSIBILITY
+   ======================================== */
+
+/* Hiding the skip link until accessed by keyboard */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 12px 20px;
+    z-index: 1000;
+}
+
+/* Displaying the skip link when focused */
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Providing visible focus indicators for keyboard users */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #B57920;
+    outline-offset: 5px;
+}
+
+/* ========================================
+   HEADER AND NAVIGATION
+   ======================================== */
+
+/* Setting the header background colour */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Arranging the logo and navigation links horizontally */
+.navbar {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Styling the website logo */
+.logo {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+/* Displaying navigation links in a horizontal layout */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+/* Styling individual navigation links */
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 6px;
+    transition: color 0.3s ease;
+}
+
+/* Highlighting hovered links and the current page */
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+
+/* Creating a full-width hero section with a dark overlay */
+.hero {
+    min-height: 85vh;
+    background-color: var(--primary-color);
+    background-image:
+        linear-gradient(
+            rgba(15, 35, 30, 0.55),
+            rgba(15, 35, 30, 0.65)
+        ),
+        url('../images/hero-nepal.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 80px 6%;
+}
+
+/* Limiting the width of hero text for readability */
+.hero-content {
+    max-width: 850px;
+}
+
+/* Styling the slogan above the main heading */
+.hero .tagline {
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Styling the main homepage heading */
+.hero h1 {
+    font-size: clamp(42px, 6vw, 80px);
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Styling the hero description */
+.hero-content > p:not(.tagline) {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* ========================================
+   BUTTONS
+   ======================================== */
+
+/* Styling the main call-to-action button */
+.btn {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 15px 35px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 3px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Adding visual feedback when hovering over buttons */
+.btn:hover {
+    background-color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   INTRODUCTION SECTION
+   ======================================== */
+
+/* Centring the introduction and providing generous spacing */
+.introduction {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 90px 6%;
+    text-align: center;
+}
+
+/* Styling the small section label */
+.section-label {
+    color: #80652F;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Styling the introduction heading */
+.introduction h2 {
+    font-size: clamp(30px, 4vw, 46px);
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+/* Improving the readability of the introduction paragraph */
+.introduction > p:not(.section-label) {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* ========================================
+   FEATURED TOURISM CARDS
+   ======================================== */
+
+/* Styling the featured tourism section */
+.featured {
+    padding: 70px 6% 90px;
+    background-color: #EDE9DF;
+}
+
+/* Centring the featured section heading */
+.featured h2 {
+    color: var(--primary-color);
+    font-size: clamp(30px, 4vw, 42px);
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+/* Creating a three-column responsive card layout */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Styling each individual tourism card */
+.feature-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Creating a subtle lifting effect on hover */
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Styling card images with consistent dimensions */
+.feature-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Styling the card headings */
+.feature-card h3 {
+    color: var(--primary-color);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+/* Styling the card descriptions */
+.feature-card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Styling card links and aligning them at the bottom */
+.feature-card a {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: auto;
+    align-self: flex-start;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+/* Highlighting card links on hover */
+.feature-card a:hover {
+    color: #80652F;
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+/* Styling the footer using the primary brand colour */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 45px 6%;
+}
+
+/* Styling the website name in the footer */
+footer h2 {
+    color: var(--secondary-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* Styling footer text and copyright information */
+footer p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Adjusting the layout for tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Adjusting the layout for mobile devices */
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 60px 20px;
+    }
+
+    .hero .tagline {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content > p:not(.tagline) {
+        font-size: 15px;
+    }
+
+    .introduction {
+        padding: 60px 20px;
+    }
+
+    .featured {
+        padding: 50px 20px;
+    }
+
+    /* Displaying cards in a single column on mobile */
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+    footer {
+        padding: 35px 20px;
+    }
+}
+
+/* Reducing animation for users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .btn:hover,
+    .feature-card:hover {
+        transform: none;
+    }
+}
+
+
+/* ========================================
+   HERITAGE PAGE
+   ======================================== */
+
+/* Styling the shared page banner */
+.page-banner {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 90px 6%;
+}
+
+.page-banner .tagline {
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.page-banner h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    margin-bottom: 20px;
+}
+
+.page-banner p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* Styling the heritage section and filtering buttons */
+.heritage-section {
+    background-color: #EDE9DF;
+    padding: 70px 6% 90px;
+}
+
+.heritage-section h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 30px;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    font-family: var(--body-font);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 25px;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    background-color: transparent;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.filter-status {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* Creating the responsive heritage card layout */
+.heritage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.heritage-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.heritage-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.heritage-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.heritage-content {
+    padding: 25px;
+}
+
+.category-label {
+    display: inline-block;
+    background-color: #F1E8D4;
+    color: #654D24;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+
+.heritage-content h3 {
+    color: var(--primary-color);
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.heritage-content .location {
+    color: #80652F;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.heritage-content p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Styling the responsible tourism section */
+.heritage-note {
+    text-align: center;
+    padding: 80px 6%;
+    background-color: var(--background-color);
+}
+
+.heritage-note h2 {
+    color: var(--primary-color);
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 20px;
+}
+
+.heritage-note p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.heritage-note .btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+
+/* Adjusting the heritage layout for smaller screens */
+@media (max-width: 1024px) {
+    .heritage-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .page-banner {
+        padding: 60px 20px;
+    }
+
+    .heritage-section {
+        padding: 50px 20px;
+    }
+
+    .heritage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-buttons {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .heritage-note {
+        padding: 50px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .heritage-card:hover {
+        transform: none;
+    }
+}
+
+/* ========================================
+   CULTURE PAGE
+   ======================================== */
+
+/* Styling the cultural section and navigation tabs */
+.culture-section {
+    background-color: #EDE9DF;
+    padding: 70px 6% 90px;
+}
+
+.culture-section > h2 {
+    color: var(--primary-color);
+    font-size: clamp(30px, 4vw, 42px);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.culture-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.culture-tab {
+    font-family: var(--body-font);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 25px;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    background-color: transparent;
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.culture-tab:hover,
+.culture-tab.active {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.panel-heading {
+    color: var(--primary-color);
+    font-size: clamp(26px, 3vw, 34px);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.culture-panel[hidden] {
+    display: none;
+}
+
+
+/* Creating the responsive cultural card layout */
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.culture-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.culture-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.culture-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.culture-content {
+    padding: 25px;
+}
+
+.culture-content h3 {
+    color: var(--primary-color);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.culture-content p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Styling the cultural customs cards */
+.custom-card {
+    background-color: var(--white);
+    border-top: 4px solid var(--secondary-color);
+    border-radius: 6px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.custom-card h3 {
+    color: var(--primary-color);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.custom-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Adjusting the cultural layout for smaller screens */
+@media (max-width: 1024px) {
+
+    .culture-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .culture-section {
+        padding: 50px 20px;
+    }
+
+    .culture-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .culture-tabs {
+        gap: 10px;
+    }
+
+    .culture-tab {
+        font-size: 12px;
+        padding: 10px 15px;
+    }
+
+    .culture-card img {
+        height: 220px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .culture-card:hover {
+        transform: none;
+    }
+}
+
+/* ========================================
+   GALLERY PAGE
+   ======================================== */
+
+/* Styling the photography gallery section */
+.gallery-section {
+    background-color: var(--background-color);
+    padding: 80px 6% 90px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: var(--primary-color);
+    font-size: clamp(30px, 4vw, 46px);
+    margin-bottom: 20px;
+}
+
+.gallery-description {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* Creating a responsive photography grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    cursor: pointer;
+    font-family: var(--body-font);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 15px 18px;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.85)
+    );
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
+
+
+/* Styling the enlarged image lightbox */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    width: 95%;
+    max-width: 1200px;
+    max-height: 95vh;
+    margin: auto;
+    padding: 50px 20px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #152B26;
+    color: var(--white);
+    overflow: auto;
+}
+
+.lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.88);
+}
+
+.lightbox-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.lightbox figure {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+#lightbox-image {
+    width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+#lightbox-caption {
+    font-family: var(--heading-font);
+    font-size: 24px;
+    margin-top: 20px;
+    color: var(--secondary-color);
+}
+
+#lightbox-counter {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* Styling the lightbox navigation controls */
+.lightbox-close {
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    border: none;
+    color: var(--white);
+    font-size: 36px;
+    cursor: pointer;
+}
+
+.lightbox-arrow {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.lightbox-arrow:hover {
+    background-color: var(--white);
+}
+
+.lightbox-close:hover {
+    color: var(--secondary-color);
+}
+
+
+/* Adjusting the gallery layout for smaller screens */
+@media (max-width: 1024px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .gallery-section {
+        padding: 50px 20px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+    .lightbox {
+        padding: 50px 10px 20px;
+    }
+
+    .lightbox-content {
+        gap: 8px;
+    }
+
+    .lightbox-arrow {
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
+    }
+
+    #lightbox-caption {
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-item:hover img {
+        transform: none;
+    }
+}
+
+/* ========================================
+   TRAVEL GUIDE PAGE
+   ======================================== */
+
+/* Styling the cultural itinerary section */
+.itinerary-section {
+    background-color: #EDE9DF;
+    padding: 70px 6% 90px;
+}
+
+.itinerary-section h2,
+.season-section h2,
+.travel-tips h2,
+.faq-section h2 {
+    color: var(--primary-color);
+    font-size: clamp(30px, 4vw, 42px);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.travel-description {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto 40px;
+}
+
+.itinerary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.itinerary-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.itinerary-card:hover {
+    transform: translateY(-6px);
+}
+
+.itinerary-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.itinerary-content {
+    padding: 25px;
+}
+
+.itinerary-content h3 {
+    color: var(--primary-color);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.itinerary-content p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.itinerary-content ul {
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.itinerary-content li {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.itinerary-content li::marker {
+    color: var(--secondary-color);
+}
+
+
+/* Presenting seasonal travel information */
+.season-section {
+    background-color: var(--background-color);
+    padding: 80px 6%;
+    text-align: center;
+}
+
+.season-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+}
+
+.season-card {
+    background-color: var(--white);
+    padding: 30px 20px;
+    border-radius: 8px;
+    border-top: 4px solid var(--secondary-color);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.season-card h3 {
+    color: var(--primary-color);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.season-months {
+    color: #80652F;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.season-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Styling essential travel advice */
+.travel-tips {
+    background-color: #EDE9DF;
+    padding: 80px 6%;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+}
+
+.tip-card {
+    background-color: var(--white);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 6px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.tip-card h3 {
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.tip-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Styling the interactive FAQ accordion */
+.faq-section {
+    background-color: var(--background-color);
+    padding: 80px 6%;
+    text-align: center;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.faq-item {
+    background-color: var(--white);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 22px 25px;
+    border: none;
+    background-color: var(--white);
+    color: var(--primary-color);
+    font-family: var(--body-font);
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.faq-question:hover,
+.faq-question[aria-expanded="true"] {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.faq-icon {
+    flex-shrink: 0;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.faq-answer {
+    padding: 25px;
+    border-top: 1px solid #EDE9DF;
+}
+
+.faq-answer[hidden] {
+    display: none;
+}
+
+.faq-answer p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.faq-answer a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+
+/* Adjusting the travel guide for smaller screens */
+@media (max-width: 1024px) {
+
+    .itinerary-grid,
+    .season-grid,
+    .tips-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .itinerary-section,
+    .season-section,
+    .travel-tips,
+    .faq-section {
+        padding: 50px 20px;
+    }
+
+    .itinerary-grid,
+    .season-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .itinerary-card img {
+        height: 220px;
+    }
+
+    .faq-question {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+    .faq-answer {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .itinerary-card:hover {
+        transform: none;
+    }
+}
+
+/* ========================================
+   CONTACT PAGE
+   ======================================== */
+
+/* Creating the responsive contact page layout */
+.contact-section {
+    background-color: var(--background-color);
+    padding: 80px 6%;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.contact-information h2,
+.contact-form-wrapper h2 {
+    color: var(--primary-color);
+    font-size: clamp(28px, 3vw, 38px);
+    margin-bottom: 20px;
+}
+
+.contact-information > p {
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+/* Styling contact information and resource links */
+.contact-detail {
+    padding: 25px 0;
+    border-top: 1px solid #D9D5CA;
+}
+
+.contact-detail h3 {
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.contact-detail p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.contact-detail ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-detail li {
+    margin-bottom: 12px;
+}
+
+.contact-detail a {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.contact-detail a:hover {
+    color: #80652F;
+}
+
+
+/* Styling the contact form and input fields */
+.contact-form-wrapper {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-description {
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #252525;
+    font-family: var(--body-font);
+    font-size: 14px;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+    border-color: var(--primary-color);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.character-count {
+    font-size: 12px;
+    color: #666666;
+    text-align: right;
+    margin-top: 5px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-family: var(--body-font);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.form-note {
+    font-size: 12px;
+    color: #666666;
+    line-height: 1.7;
+    margin-top: 15px;
+    text-align: center;
+}
+
+
+/* Displaying validation errors and confirmation messages */
+.error-message {
+    display: block;
+    color: #B3261E;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.form-group [aria-invalid="true"] {
+    border-color: #B3261E;
+    background-color: #FFF8F8;
+}
+
+.form-success {
+    background-color: #E7F3E9;
+    color: #245B32;
+    border: 1px solid #A6CBAE;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.form-success[hidden] {
+    display: none;
+}
+
+
+/* Adjusting the contact layout for smaller screens */
+@media (max-width: 900px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .contact-section {
+        padding: 50px 20px;
+    }
+
+    .contact-form-wrapper {
+        padding: 25px 20px;
+    }
+
+    .contact-detail {
+        padding: 20px 0;
+    }
+}
