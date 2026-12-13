@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore photographs of Nepal's cultural heritage, historical landmarks, festivals and traditions.">
+
+    <title>Gallery | Timeless Nepal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Creating the navigation bar -->
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">Timeless Nepal</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="heritage.html">Heritage</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="gallery.html" class="active" aria-current="page">Gallery</a></li>
+                <li><a href="travel.html">Travel Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Introducing the photography gallery -->
+        <section class="page-banner">
+
+            <p class="tagline">Nepal Through the Lens</p>
+
+            <h1>Moments of Timeless Beauty</h1>
+
+            <p>
+                A visual journey through Nepal's heritage,
+                traditions and cultural treasures.
+            </p>
+
+        </section>
+
+        <!-- Displaying cultural and heritage photographs -->
+        <section class="gallery-section">
+
+            <p class="section-label">Capturing Nepal</p>
+
+            <h2>Discover Nepal in Pictures</h2>
+
+            <p class="gallery-description">
+                Explore the beauty of Nepal through photographs
+                of its historical landmarks, colourful festivals
+                and traditional experiences. Select any photograph
+                to view it in greater detail.
+            </p>
+
+            <div class="gallery-grid">
+
+                <button type="button" class="gallery-item"
+                        data-caption="Kathmandu Durbar Square">
+
+                    <img src="images/kathmandu.jpg"
+                         alt="Historical architecture at Kathmandu Durbar Square"
+                         loading="lazy">
+
+                    <span>Kathmandu Durbar Square</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Patan Durbar Square">
+
+                    <img src="images/patan.jpg"
+                         alt="Traditional temples at Patan Durbar Square"
+                         loading="lazy">
+
+                    <span>Patan Durbar Square</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Bhaktapur Durbar Square">
+
+                    <img src="images/bhaktapur.jpg"
+                         alt="Historic buildings at Bhaktapur Durbar Square"
+                         loading="lazy">
+
+                    <span>Bhaktapur Durbar Square</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Boudhanath Stupa">
+
+                    <img src="images/boudhanath.jpg"
+                         alt="Sacred Buddhist stupa in Kathmandu"
+                         loading="lazy">
+
+                    <span>Boudhanath Stupa</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Tihar Festival">
+
+                    <img src="images/tihar.jpg"
+                         alt="Traditional decorations during Tihar"
+                         loading="lazy">
+
+                    <span>Tihar Festival</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Indra Jatra">
+
+                    <img src="images/indra-jatra.jpg"
+                         alt="Traditional Indra Jatra festival celebrations"
+                         loading="lazy">
+
+                    <span>Indra Jatra</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Traditional Nepalese Momo">
+
+                    <img src="images/momo.jpg"
+                         alt="Traditional Nepalese momo dumplings"
+                         loading="lazy">
+
+                    <span>Traditional Momo</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Pashupatinath Temple">
+
+                    <img src="images/pashupatinath.jpg"
+                         alt="Sacred Hindu temple complex in Kathmandu"
+                         loading="lazy">
+
+                    <span>Pashupatinath Temple</span>
+
+                </button>
+
+                <button type="button" class="gallery-item"
+                        data-caption="Swayambhunath Stupa">
+
+                    <img src="images/swayambhunath.jpg"
+                         alt="Historic Swayambhunath Stupa in Kathmandu"
+                         loading="lazy">
+
+                    <span>Swayambhunath Stupa</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Creating an interactive image lightbox -->
+        <dialog id="lightbox" class="lightbox"
+                aria-labelledby="lightbox-caption">
+
+            <button type="button" id="lightbox-close"
+                    class="lightbox-close"
+                    aria-label="Close enlarged photograph"
+                    autofocus>
+                &times;
+            </button>
+
+            <div class="lightbox-content">
+
+                <button type="button" id="lightbox-prev"
+                        class="lightbox-arrow"
+                        aria-label="Previous photograph">
+                    &#10094;
+                </button>
+
+                <figure>
+
+                    <img id="lightbox-image" alt="">
+
+                    <figcaption id="lightbox-caption"></figcaption>
+
+                    <p id="lightbox-counter" aria-live="polite"></p>
+
+                </figure>
+
+                <button type="button" id="lightbox-next"
+                        class="lightbox-arrow"
+                        aria-label="Next photograph">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </dialog>
+
+        <section class="heritage-note">
+
+            <h2>Every Photograph Tells a Story</h2>
+
+            <p>
+                Beyond its breathtaking landscapes, Nepal offers
+                meaningful cultural experiences shaped by history,
+                spirituality and community. Discover these stories
+                and create unforgettable memories of your own.
+            </p>
+
+            <a href="travel.html" class="btn">Plan Your Journey</a>
+
+        </section>
+
+    </main>
+
+    <!-- Creating the website footer -->
+    <footer>
+
+        <h2>Timeless Nepal</h2>
+
+        <p>Discover the past. Experience the present. Preserve the future.</p>
+
+        <p>&copy; 2026 Timeless Nepal. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>

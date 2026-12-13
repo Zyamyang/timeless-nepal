@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect with Timeless Nepal and explore information about Nepal's cultural heritage and tourism.">
+
+    <title>Contact | Timeless Nepal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Creating the navigation bar -->
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">Timeless Nepal</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="heritage.html">Heritage</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="travel.html">Travel Guide</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Introducing the contact page -->
+        <section class="page-banner">
+
+            <p class="tagline">Let's Connect</p>
+
+            <h1>Your Journey Starts with a Conversation</h1>
+
+            <p>
+                Connect with Timeless Nepal and discover
+                more about Nepal's cultural treasures.
+            </p>
+
+        </section>
+
+        <section class="contact-section">
+
+            <div class="contact-container">
+
+                <!-- Providing contact information and useful resources -->
+                <div class="contact-information">
+
+                    <p class="section-label">Get in Touch</p>
+
+                    <h2>We'd Love to Hear from You</h2>
+
+                    <p>
+                        Have questions about Nepal's cultural heritage,
+                        traditional festivals or travel experiences?
+                        Share your enquiries, suggestions and feedback
+                        through our contact form.
+                    </p>
+
+                    <div class="contact-detail">
+
+                        <h3>Our Inspiration</h3>
+
+                        <p>Kathmandu, Nepal</p>
+
+                        <p>
+                            Inspired by Nepal's rich history,
+                            diverse communities and living traditions.
+                        </p>
+
+                    </div>
+
+                    <div class="contact-detail">
+
+                        <h3>Useful Resources</h3>
+
+                        <ul>
+                            <li>
+                                <a href="https://ntb.gov.np/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Nepal Tourism Board
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://whc.unesco.org/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    UNESCO World Heritage Centre
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.immigration.gov.np/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Nepal Department of Immigration
+                                </a>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                    <div class="contact-detail">
+
+                        <h3>Before Getting in Touch</h3>
+
+                        <p>
+                            Visit our Travel Guide for frequently
+                            asked questions, travel recommendations
+                            and cultural etiquette.
+                        </p>
+
+                        <a href="travel.html" class="contact-link">
+                            Explore Travel Guide
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Creating the contact form -->
+                <div class="contact-form-wrapper">
+
+                    <h2>Send Us a Message</h2>
+
+                    <p class="form-description">
+                        Fields marked with an asterisk (*) are required.
+                    </p>
+
+                    <form id="contact-form" novalidate>
+
+                        <div class="form-group">
+
+                            <label for="full-name">Full Name *</label>
+
+                            <input type="text"
+                                   id="full-name"
+                                   name="fullName"
+                                   placeholder="Enter your full name"
+                                   autocomplete="name"
+                                   aria-describedby="name-error"
+                                   required>
+
+                            <span id="name-error"
+                                  class="error-message"></span>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address *</label>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="Enter your email address"
+                                   autocomplete="email"
+                                   aria-describedby="email-error"
+                                   required>
+
+                            <span id="email-error"
+                                  class="error-message"></span>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="country">Country</label>
+
+                            <input type="text"
+                                   id="country"
+                                   name="country"
+                                   placeholder="Enter your country"
+                                   autocomplete="country-name">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="enquiry">Enquiry Type *</label>
+
+                            <select id="enquiry"
+                                    name="enquiry"
+                                    aria-describedby="enquiry-error"
+                                    required>
+
+                                <option value="">Select enquiry type</option>
+                                <option value="heritage">Heritage Sites</option>
+                                <option value="culture">Culture and Traditions</option>
+                                <option value="travel">Travel Information</option>
+                                <option value="feedback">Website Feedback</option>
+                                <option value="other">Other Enquiries</option>
+
+                            </select>
+
+                            <span id="enquiry-error"
+                                  class="error-message"></span>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message *</label>
+
+                            <textarea id="message"
+                                      name="message"
+                                      rows="6"
+                                      minlength="10"
+                                      maxlength="500"
+                                      placeholder="Write your message..."
+                                      aria-describedby="message-error character-count"
+                                      required></textarea>
+
+                            <p id="character-count"
+                               class="character-count">
+                                0 / 500 characters
+                            </p>
+
+                            <span id="message-error"
+                                  class="error-message"></span>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Submit Message
+                        </button>
+
+                        <p class="form-note">
+                            This is a demonstration contact form created
+                            for educational purposes. Messages are not
+                            transmitted or stored.
+                        </p>
+
+                        <div id="form-success"
+                             class="form-success"
+                             role="status"
+                             hidden></div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="heritage-note">
+
+            <h2>Discover. Experience. Preserve.</h2>
+
+            <p>
+                Together, we can appreciate Nepal's cultural diversity,
+                celebrate its living traditions and help preserve
+                its timeless heritage for future generations.
+            </p>
+
+            <a href="index.html" class="btn">Return to Homepage</a>
+
+        </section>
+
+    </main>
+
+    <!-- Creating the website footer -->
+    <footer>
+
+        <h2>Timeless Nepal</h2>
+
+        <p>Discover the past. Experience the present. Preserve the future.</p>
+
+        <p>&copy; 2026 Timeless Nepal. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>

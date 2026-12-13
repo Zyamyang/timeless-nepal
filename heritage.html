@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Setting up metadata and linking external files -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Nepal's historical landmarks, sacred temples and UNESCO World Heritage Sites.">
+
+    <title>Heritage | Timeless Nepal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Creating the navigation bar -->
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">Timeless Nepal</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="heritage.html" class="active" aria-current="page">Heritage</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="travel.html">Travel Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Introducing Nepal's historical heritage -->
+        <section class="page-banner">
+
+            <p class="tagline">Explore the Past</p>
+
+            <h1>Nepal's Timeless Heritage</h1>
+
+            <p>
+                Discover sacred landmarks, ancient cities
+                and centuries of history.
+            </p>
+
+        </section>
+
+        <section class="introduction">
+
+            <p class="section-label">Preserving Our History</p>
+
+            <h2>A Journey Through Centuries</h2>
+
+            <p>
+                Nepal is home to remarkable historical and religious
+                landmarks that reflect its rich cultural identity.
+                The Kathmandu Valley preserves centuries of artistic
+                achievement, traditional architecture and spiritual
+                practices that continue to shape everyday life.
+            </p>
+
+        </section>
+
+        <!-- Displaying interactive filtering options -->
+        <section class="heritage-section">
+
+            <h2>Explore Heritage Sites</h2>
+
+            <div class="filter-buttons" role="group" aria-label="Filter heritage sites">
+
+                <button type="button" class="filter-btn active"
+                        data-filter="all" aria-pressed="true">
+                    All Sites
+                </button>
+
+                <button type="button" class="filter-btn"
+                        data-filter="historical" aria-pressed="false">
+                    Historical
+                </button>
+
+                <button type="button" class="filter-btn"
+                        data-filter="religious" aria-pressed="false">
+                    Religious
+                </button>
+
+            </div>
+
+            <p id="filter-status" class="filter-status" aria-live="polite">
+                Showing all 6 heritage sites.
+            </p>
+
+            <!-- Displaying historical and religious destinations -->
+            <div class="heritage-grid">
+
+                <article class="heritage-card" data-category="historical">
+
+                    <img src="images/kathmandu.jpg"
+                         alt="Historic temples and palaces at Kathmandu Durbar Square"
+                         loading="lazy">
+
+                    <div class="heritage-content">
+
+                        <span class="category-label">Historical</span>
+
+                        <h3>Kathmandu Durbar Square</h3>
+
+                        <p class="location">Kathmandu, Nepal</p>
+
+                        <p>
+                            Once the centre of royal power, Kathmandu
+                            Durbar Square features ancient palaces,
+                            courtyards and traditional Newari architecture.
+                            It remains an important centre of cultural
+                            and religious celebrations.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="heritage-card" data-category="historical">
+
+                    <img src="images/patan.jpg"
+                         alt="Traditional temples at Patan Durbar Square"
+                         loading="lazy">
+
+                    <div class="heritage-content">
+
+                        <span class="category-label">Historical</span>
+
+                        <h3>Patan Durbar Square</h3>
+
+                        <p class="location">Lalitpur, Nepal</p>
+
+                        <p>
+                            Renowned for its artistic heritage, Patan
+                            Durbar Square showcases intricate wood
+                            carvings, stone temples and historic royal
+                            architecture. It reflects the craftsmanship
+                            of the Newar community.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="heritage-card" data-category="historical">
+
+                    <img src="images/bhaktapur.jpg"
+                         alt="Historic architecture at Bhaktapur Durbar Square"
+                         loading="lazy">
+
+                    <div class="heritage-content">
+
+                        <span class="category-label">Historical</span>
+
+                        <h3>Bhaktapur Durbar Square</h3>
+
+                        <p class="location">Bhaktapur, Nepal</p>
+
+                        <p>
+                            Bhaktapur preserves medieval architecture,
+                            traditional pottery and historic courtyards.
+                            Its remarkable temples and royal palace
+                            provide insight into Nepal's artistic
+                            and cultural history.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="heritage-card" data-category="religious">
+
+                    <img src="images/pashupatinath.jpg"
+                         alt="Pashupatinath Temple beside the Bagmati River"
+                         loading="lazy">
+
+                    <div class="heritage-content">
+
+                        <span class="category-label">Religious</span>
+
+                        <h3>Pashupatinath Temple</h3>
+
+                        <p class="location">Kathmandu, Nepal</p>
+
+                        <p>
+                            Dedicated to Lord Shiva, Pashupatinath is
+                            one of Nepal's most sacred Hindu temple
+                            complexes. Located beside the Bagmati River,
+                            it attracts pilgrims and visitors from
+                            around the world.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="heritage-card" data-category="religious">
+
+                    <img src="images/boudhanath.jpg"
+                         alt="Boudhanath Stupa with colourful Buddhist prayer flags"
+                         loading="lazy">
+
+                    <div class="heritage-content">
+
+                        <span class="category-label">Religious</span>
+
+                        <h3>Boudhanath Stupa</h3>
+
+                        <p class="location">Kathmandu, Nepal</p>
+
+                        <p>
+                            Boudhanath is a significant centre of
+                            Tibetan Buddhist culture. Its enormous
+                            white dome, prayer wheels and surrounding
+                            monasteries create an atmosphere of
+                            spirituality and devotion.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="heritage-card" data-category="religious">
+
+                    <img src="images/swayambhunath.jpg"
+                         alt="Golden Swayambhunath Stupa overlooking Kathmandu"
+                         loading="lazy">
+
+                    <div class="heritage-content">
+
+                        <span class="category-label">Religious</span>
+
+                        <h3>Swayambhunath Stupa</h3>
+
+                        <p class="location">Kathmandu, Nepal</p>
+
+                        <p>
+                            Commonly known as the Monkey Temple,
+                            Swayambhunath is an ancient religious
+                            complex overlooking the Kathmandu Valley.
+                            It represents the coexistence of Buddhist
+                            and Hindu traditions.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Encouraging responsible heritage tourism -->
+        <section class="heritage-note">
+
+            <h2>Preserving Nepal's Heritage</h2>
+
+            <p>
+                Respect local customs, follow photography guidelines,
+                avoid touching fragile monuments and support local
+                communities. Responsible tourism helps protect
+                Nepal's cultural heritage for future generations.
+            </p>
+
+            <a href="travel.html" class="btn">Plan Your Visit</a>
+
+        </section>
+
+    </main>
+
+    <!-- Creating the website footer -->
+    <footer>
+
+        <h2>Timeless Nepal</h2>
+
+        <p>Discover the past. Experience the present. Preserve the future.</p>
+
+        <p>&copy; 2026 Timeless Nepal. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
